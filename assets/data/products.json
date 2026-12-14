@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "name": "Kablosuz Kulaklık Pro",
+    "category": "Ses",
+    "price": 1890,
+    "image": "assets/images/kulaklik.png",
+    "description": "Aktif gürültü engelleme ve 30 saate kadar pil ömrü sunan hafif kulak üstü tasarım.",
+    "specs": {
+      "Bağlantı": "Bluetooth 5.3",
+      "Pil Ömrü": "30 Saat",
+      "Ağırlık": "240 g"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Akıllı Saat S2",
+    "category": "Giyilebilir",
+    "price": 2450,
+    "image": "assets/images/saat.png",
+    "description": "Günlük adım, nabız ve uyku takibi yapabilen suya dayanıklı AMOLED ekranlı akıllı saat.",
+    "specs": {
+      "Ekran": "1.43 inç AMOLED",
+      "Suya Dayanıklılık": "5 ATM",
+      "Pil": "7 Gün"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Mini Bluetooth Hoparlör",
+    "category": "Ses",
+    "price": 980,
+    "image": "assets/images/hoparlor.png",
+    "description": "Kompakt boyutuna rağmen 360 derece dengeli ses sunan taşınabilir masaüstü hoparlör.",
+    "specs": {
+      "Çıkış Gücü": "12 W",
+      "Şarj": "USB-C",
+      "Boyut": "10 cm"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Mekanik Klavye TKL",
+    "category": "Aksesuar",
+    "price": 1650,
+    "image": "assets/images/klavye.png",
+    "description": "Sessiz red switch tuşlara ve kompakt yerleşime sahip kablosuz mekanik klavye.",
+    "specs": {
+      "Switch": "Sessiz Red",
+      "Düzen": "Türkçe Q / TKL",
+      "Bağlantı": "Kablolu & Bluetooth"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Hızlı Powerbank 20K",
+    "category": "Aksesuar",
+    "price": 840,
+    "image": "assets/images/powerbank.png",
+    "description": "Çift USB-C çıkışıyla telefon ve tabletleri aynı anda hızlı şarj edebilen taşınabilir batarya.",
+    "specs": {
+      "Kapasite": "20.000 mAh",
+      "Çıkış": "22.5 W Hızlı Şarj",
+      "Gövde": "Mat Alüminyum"
+    }
+  },
+  {
+    "id": 6,
+    "name": "LED Çalışma Lambası",
+    "category": "Aydınlatma",
+    "price": 720,
+    "image": "assets/images/lamba.png",
+    "description": "Göz yormayan 3 kademeli sıcak ve soğuk ışık ayarlı minimalist masa lambası.",
+    "specs": {
+      "Işık Modu": "3 Kademe",
+      "Güç": "8 W LED",
+      "Malzeme": "Metal & Mat Kaplama"
+    }
+  }
+]
